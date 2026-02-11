@@ -1,0 +1,72 @@
+int a;
+int b;
+int x;
+
+a := 0;
+b := 2;
+x := 0;
+
+/* --- true/false + if/else --- */
+if true then
+  111;
+fi
+
+if false then
+  222;
+else
+  333;
+fi
+
+/* --- while + break --- */
+while a < 10 do
+  a := a + 1;
+
+  if a = 3 then
+    break;
+  fi
+
+  a;
+done
+
+a;   /* debería quedar 3 */
+
+/* --- do-until (se ejecuta al menos una vez) --- */
+do
+  x := x + 1;
+  x;
+until x = 2
+
+/* --- repeat (n=3) --- */
+repeat 3 do
+  444;
+done
+
+/* --- for unrolled (1..3, límite típico 5) --- */
+for i in 1..3 do
+  i;
+done
+
+/* --- for normal (1..6) --- */
+for j in 1..6 do
+  j;
+done
+
+/* --- switch dentro de while (case/default) --- */
+a := 0;
+while a < 4 do
+  switch(a)
+  case 0:
+    900;
+    break;
+  case 2:
+    902;
+    break;
+  default:
+    999;
+    break;
+  fswitch
+
+  a := a + 1;
+done
+
+777;

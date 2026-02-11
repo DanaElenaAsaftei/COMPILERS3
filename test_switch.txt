@@ -1,0 +1,22 @@
+int a;
+a := 1;
+
+switch(a)
+case 1:
+  switch(a)
+  case 1:
+    111;
+    break;
+  default:
+    222;
+    break;
+  fswitch
+  333;
+  break;
+default:
+  999;
+  break;
+fswitch
+
+
+

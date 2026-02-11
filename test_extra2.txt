@@ -1,0 +1,74 @@
+int a;
+int b;
+int x;
+
+a := 0;
+b := 10;
+x := 0;
+
+
+if true then
+  4001;
+else
+  4002;
+fi
+
+
+if false then
+  4003;
+fi
+
+
+while (a < 20 and not (a = 7)) do
+  a := a + 1;
+
+  switch(a)
+  case 3:
+    5003;
+    break;
+  case 5:
+    5005;
+    break;
+  default:
+    5999;
+    break;
+  fswitch
+
+
+  if a = 9 then
+    break;
+  fi
+done
+
+a;   
+
+
+do
+  x := x + 1;
+  x;
+until (x = 2) or (not false and x = 99)
+
+
+repeat 0 do
+  6000;
+done
+
+
+repeat 2 do
+  6002;
+done
+
+
+for i in 2..4 do
+  i;
+done
+
+
+for j in 1..6 do
+  if j = 4 then
+    break;
+  fi
+  j;
+done
+
+8888;

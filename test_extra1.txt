@@ -1,0 +1,76 @@
+int a;
+int b;
+int x;
+
+a := 1;
+b := 0;
+x := 0;
+
+
+if 2 + 3 < 10 then
+  1001;
+fi
+
+
+if 3 * 3 = 8 then
+  1002;
+else
+  1003;
+fi
+
+
+if (a < 5 and not false) or (b = 1) then
+  1004;
+else
+  1005;
+fi
+
+
+while x < 6 do
+  switch (x)
+  case 0:
+    2000;
+    break;
+  case 2:
+    2002;
+    break;
+  case 4:
+    2004;
+    break;
+  default:
+    2999;
+    break;
+  fswitch
+
+  x := x + 1;
+
+  
+  if x = 5 then
+    break;
+  fi
+done
+
+x;   
+
+
+do
+  b := b + 1;
+  b;
+until b = 2
+
+
+repeat 3 do
+  3003;
+done
+
+
+for i in 1..3 do
+  i;
+done
+
+
+for j in 1..6 do
+  j;
+done
+
+7777;
